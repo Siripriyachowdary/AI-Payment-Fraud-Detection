@@ -1,0 +1,1 @@
+# MySQL database\nWe will add the schema after defining the application workflow.\n
